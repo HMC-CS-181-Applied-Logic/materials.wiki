@@ -1,1 +1,1 @@
-Welcome to the materials wiki!
+Welcome to the HMC CS181 U materials wiki!
