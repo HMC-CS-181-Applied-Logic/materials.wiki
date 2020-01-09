@@ -1,0 +1,1 @@
+HMC CS 181 U: Applied Logic and Automated Reasoning
