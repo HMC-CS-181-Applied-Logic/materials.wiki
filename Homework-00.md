@@ -30,9 +30,9 @@ Note: **If you have a CS lab machine account (aka a knuth account), do not use t
 **The remainder of these instructions will assume that you are working on a machine in the HMC CS computer labs. Otherwise, I assume that you have correctly installed Docker on your own machine and you can make any adjustments necessary to the instructions to make this work for your personal device.**
 
 
-## GitHub Classroom
+## GitHub and GitHub Classroom
 
-If you do not already have a GitHub Classroom account you will need to create one. You can do so on their website. If you already have a GitHub account, *I think* that automatically gives you a GitHub Classroom account, so try your GitHub credentials first.
+If you do not already have a GitHub account you will need to create one. You can do so on their website. If you already have a GitHub account, that automatically gives you a GitHub Classroom account, so try your GitHub credentials.
 
 https://classroom.github.com
 
@@ -48,13 +48,13 @@ If you are working with a partner, you should create a team for you and your par
 
 **If you have any trouble, please remember to post on Piazza!**
 
-Once you have accepted the assignment, it should show up as a repository on your giyhub account.
+Once you have accepted the assignment, it should show up as a repository on your github account.
 
 
 
 ## Clone the Assignment repository
 
-Clone the assignment repository to somewhere on the machine you are using with the guest account. 
+Clone the assignment repository to somewhere on the lab machine you are using with the guest account. 
 
 
 ## Run the CS181U Docker
@@ -202,4 +202,11 @@ This should generate a big block of text about NuSMV, but at the end, it should 
 Edit the file `answer-c.md`. Paste in the last line of output from running NuSMV on the file.
 
 **Remember to add, commit, and push!!**
+
+
+### How to submit
+
+Guess what? You already did. As long as you commit and push by the deadline, that is all you need to do. 
+
+I will clone the version of your repo at the commit timestamp closest to, but before the deadline, and grade that. 
 
