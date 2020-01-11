@@ -204,7 +204,7 @@ Edit the file `answer-c.md`. Paste in the last line of output from running NuSMV
 **Remember to add, commit, and push!!**
 
 
-### How to submit
+# How to submit
 
 Guess what? You already did. As long as you commit and push by the deadline, that is all you need to do. 
 
