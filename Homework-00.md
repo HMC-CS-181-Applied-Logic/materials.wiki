@@ -73,7 +73,7 @@ Applications (Network) --> Utilities --> Docker
 2. Run the following command. This will download the Docker image for this course, which contains all necessary software and dependencies, and then start it up for you. 
 
 ```
-docker run -v $(pwd):/home/student/cs181u -it harveymudd/cs181 /bin/zsh
+docker run -v $(pwd):/home/student/cs181u -it harveymudd/cs181u /bin/zsh
 ```
 
 
