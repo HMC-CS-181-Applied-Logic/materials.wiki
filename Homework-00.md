@@ -76,6 +76,12 @@ Applications (Network) --> Utilities --> Docker
 docker run -v $(pwd):/home/student/cs181u -it harveymudd/cs181u /bin/zsh
 ```
 
+If that didn't work, some systems need a specific part of the command to be inside quotes, so try this instead:
+
+```
+docker run -v "$(pwd):/home/student/cs181u" -it harveymudd/cs181u /bin/zsh
+```
+
 
 - `docker` starts up the Docker program.
 - `run` says that you want to run a Docker container (rather than build, tag, push, etc.), downloading it if necessary. 
