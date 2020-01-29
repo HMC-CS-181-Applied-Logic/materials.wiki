@@ -6,7 +6,7 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [Lecture 02: Boolean Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-02.pdf)
 
-- [Lecture 03: DPLL](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-03.pdf)
+- [Lecture 03: DPLL](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/Lecture-03.pdf)
 
 
 # Assignments
