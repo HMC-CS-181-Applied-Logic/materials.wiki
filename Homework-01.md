@@ -1,0 +1,45 @@
+# Homework 00
+
+## Due Date
+
+This assignment is due on Wednesday February 5 at 11:59 PM.
+
+## Learning goals
+
+The main goals of this assignment are to become familiar with implementing operations for propositional logic formulas.
+
+
+## Accept the Homework-01 Repository
+
+As long as you have a GitHub Classroom Account, you can accept an invitation to the Homework-00 starter code repository by following this link
+
+https://classroom.github.com/g/NwoUL3DD
+
+If you are working with a partner, you should create a team for you and your partner when prompted by GitHub Classroom and your partner should then add themselves to the team when accepting the assignment invitation.
+
+**If you have any trouble, please remember to post on Piazza!**
+
+Once you have accepted the assignment, it should show up as a repository on your github account.
+
+
+## Clone the Assignment repository
+
+Clone the assignment repository to somewhere on the lab machine you are using with the guest account. 
+
+
+## Instructions and Written Part
+
+Inside the repo, you should find a directory called `write-up`. This contains a `.tex` file which contains the main instructions for this assignment. There are placeholders for you to fill in for the written parts. 
+
+The pdf is also available here.
+
+## Run code using the the CS181U Docker
+
+You should try to do this assignment using Docker. Please refer to Homework-00, post on Piazza, or ask a classmate or programming partner if you need to refresh yourself on using Docker.
+
+# How to submit
+
+Guess what? You already did. As long as you commit and push by the deadline, that is all you need to do. 
+
+I will clone the version of your repo at the commit timestamp closest to, but before the deadline, and grade that. 
+
