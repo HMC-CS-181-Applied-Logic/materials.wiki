@@ -82,6 +82,12 @@ If that didn't work, some systems need a specific part of the command to be insi
 docker run -v "$(pwd):/home/student/cs181u" -it harveymudd/cs181u /bin/zsh
 ```
 
+If *that* didn't work, and you are using Windows power shell, try changing the parentheses to curly brackets:
+
+```
+docker run -v "${pwd}:/home/student/cs181u" -it harveymudd/cs181u /bin/zsh
+```
+
 
 - `docker` starts up the Docker program.
 - `run` says that you want to run a Docker container (rather than build, tag, push, etc.), downloading it if necessary. 
