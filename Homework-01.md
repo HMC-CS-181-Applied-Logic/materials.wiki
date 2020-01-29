@@ -31,7 +31,7 @@ Clone the assignment repository to somewhere on the lab machine you are using wi
 
 Inside the repo, you should find a directory called `write-up`. This contains a `.tex` file which contains the main instructions for this assignment. There are placeholders for you to fill in for the written parts. 
 
-The pdf is also available here.
+[The pdf is also available here.](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/hw-01.pdf)
 
 ## Run code using the the CS181U Docker
 
