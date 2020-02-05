@@ -10,7 +10,7 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [Lecture 04: Shannon Expansions, DPLL, BDDs](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-04.pdf)
 
-- [Lecture 05: Shannon Expansions, DPLL, BDDs](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-05.pdf)
+- [Lecture 05: Operations on BDDs](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-05.pdf)
 
 # Assignments
 
