@@ -12,6 +12,11 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [Lecture 05: Operations on BDDs](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-05.pdf)
 
+- [Lecture 06: Transition Systems, Mutual Exclusion](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-06.pdf)
+
+- [Lecture 07: Transition Systems, Linear Temportal Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-07.pdf)
+
+
 # Assignments
 
 - [Homework-00](Homework-00)
