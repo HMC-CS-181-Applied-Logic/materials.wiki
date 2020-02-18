@@ -16,6 +16,9 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [Lecture 07: Transition Systems, Linear Temportal Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-07.pdf)
 
+- [Lecture 08: NuSMV](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-08.pdf)
+
+- [Lecture 09: Computation Tree Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-09.pdf)
 
 # Assignments
 
