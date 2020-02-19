@@ -17,9 +17,7 @@ The main goal of this assignment are to
 
 As long as you have a GitHub Classroom Account, you can accept an invitation to the Homework-02 starter code repository by following this link
 
-Link Coming Soon
-<!-- https://classroom.github.com/g/xEEyT5hB
- -->
+https://classroom.github.com/a/vDVmjsSK
 
 If you are working with a partner, you should create a team for you and your partner when prompted by GitHub Classroom and your partner should then add themselves to the team when accepting the assignment invitation.
 
