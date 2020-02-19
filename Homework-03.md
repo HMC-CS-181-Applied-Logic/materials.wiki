@@ -39,11 +39,13 @@ Inside the repo, you should find a directory called `tex`. This contains a `.tex
 
 [The pdf is also available here.](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/hw-03.pdf)
 
-## Run code using the the CS181U Docker
+## Run / Write code using the the CS181U Docker
 
 In the repo, you will find a directory called `code`. This contains three sub-directories. `request-status` and `peterson-mutex` are the examples from class. I encourage you to look at these examples to get inspiration for how to complete the coding part of the assignment.
 
 You will also find the `dekker-mutex` folder, which just contains a blank `mutex.smv` file. You should complete the coding part of the assignment in this file.
+
+You might find the [NuSMV user manual helpful](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/handouts/nusmv-manual.pdf).
 
 You should try to do this assignment using Docker. Please refer to Homework-00, post on Piazza, or ask a classmate or programming partner if you need to refresh yourself on using Docker.
 
