@@ -20,9 +20,17 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [Lecture 09: Computation Tree Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-09.pdf)
 
+- [Lecture 10: Computation Tree Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-10.pdf)
+
+- [Lecture 11: Computation Tree Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-11.pdf)
+
+- [Lecture 12: Computation Tree Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-12.pdf)
+
+
 # Assignments
 
 - [Homework-00](Homework-00)
 - [Homework-01](Homework-01)
 - [Homework-02](Homework-02)
 - [Homework-03](Homework-03)
+- [Homework-03](Homework-04)
