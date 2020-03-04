@@ -1,4 +1,4 @@
-# Homework 03
+# Homework 04
 
 ## Due Date
 
@@ -14,7 +14,7 @@ The main goal of this assignment are to
 
 ## Accept the Homework-04 Repository
 
-As long as you have a GitHub Classroom Account, you can accept an invitation to the Homework-02 starter code repository by following this link
+As long as you have a GitHub Classroom Account, you can accept an invitation to the Homework-04 starter code repository by following this link
 
 https://classroom.github.com/g/jYEiJq8H
 
