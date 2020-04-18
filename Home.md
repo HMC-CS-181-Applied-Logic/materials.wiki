@@ -41,7 +41,7 @@ Welcome to the HMC CS181 U materials wiki!
 - [Homework-03](Homework-03)
 - [Homework-04](Homework-04)
 
-# Post-COVID Stuff
+# Post-COVID Shutdown Stuff
 
 ## A set of videos and slides about symbolic model checking using Z3
 
