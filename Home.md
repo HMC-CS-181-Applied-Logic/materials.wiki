@@ -40,3 +40,13 @@ Welcome to the HMC CS181 U materials wiki!
 - [Homework-02](Homework-02)
 - [Homework-03](Homework-03)
 - [Homework-04](Homework-04)
+
+# Post-COVID Stuff
+
+## A set of videos and slides about symbolic model checking using Z3
+
+- [Lecture 15: Synbolic Model Checking with Z3](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/Lecture-15.pdf)
+
+- [Video Lecture](https://www.cs.hmc.edu/~bang/181/)
+
+- [The example source code](https://www.cs.hmc.edu/~bang/181/symbolic-model-checking-example.py)
