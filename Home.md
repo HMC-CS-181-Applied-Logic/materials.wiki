@@ -26,6 +26,12 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [Lecture 12: CTL Model Checking](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-12.pdf)
 
+- [Lecture 13: LTL Model Checking](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-13.pdf)
+
+- [Lecture 14: Symbolic Model Checking](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-14.pdf)
+
+- [Lecture 15: Synbolic Model Checking with Z3](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-15.pdf)
+
 
 # Assignments
 
