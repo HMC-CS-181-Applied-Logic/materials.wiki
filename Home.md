@@ -55,8 +55,7 @@ Welcome to the HMC CS181 U materials wiki!
 
 ### Symbolic model checking bonus reading
 
-- [A great overview paper on symbolic model checking.](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/
-symbolicmodelcheckingclarkberezin.pdf)
+- [A great overview paper on symbolic model checking.](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolicmodelcheckingclarkberezin.pdf)
 
 
 <!-- 	FiniteStateAnalysisofSpaceShuttle.pdf
