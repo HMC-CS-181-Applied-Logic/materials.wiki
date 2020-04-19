@@ -57,8 +57,9 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [A great overview paper on symbolic model checking.](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolicmodelcheckingclarkberezin.pdf)
 
+- The original tech report on the [Model Checking of the Space Shuttle Guidance System!](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/FiniteStateAnalysisofSpaceShuttle.pdf) and the corresponding [smv file for the shuttle guidance system](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/shuttle-guidance.smv)
 
-<!-- 	FiniteStateAnalysisofSpaceShuttle.pdf
-	shuttle-guidance.smv
+
+<!-- 
 	symbolic-model-checking-10-to-the-20-states-and-beyond.pdf
  -->
