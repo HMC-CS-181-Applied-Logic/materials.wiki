@@ -92,7 +92,7 @@ Here is an assignment on modelling a Queue using temporal logic.
 
 ## Symbolic Execution and DPLL 
 
-The next topic of the course was to be Symbolic Execution, and i was planning to have us all implement a small symbolic execution tool using Z3 to automatically generate tests for programs. 
+The next topic of the course was to be Symbolic Execution, and I was planning to have us all implement a small symbolic execution tool using Z3 to automatically generate tests for programs. 
 
 This is a great video that covers the basics of symbolic execution, but also covers how the DPLL algorithm that we learned earler in the semester can be lifted up to handle more complex formulas over not just booleans, but integers, arrays, strings, and so on.
 
