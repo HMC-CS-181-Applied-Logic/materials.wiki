@@ -53,3 +53,13 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [A sample problem](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-mc-z3.pdf) and the [LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-mc-z3.tex)
 
+### Symbolic model checking bonus reading
+
+- [A great overview paper on symbolic model checking.](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/
+symbolicmodelcheckingclarkberezin.pdf)
+
+
+<!-- 	FiniteStateAnalysisofSpaceShuttle.pdf
+	shuttle-guidance.smv
+	symbolic-model-checking-10-to-the-20-states-and-beyond.pdf
+ -->
