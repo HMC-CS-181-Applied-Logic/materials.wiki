@@ -71,6 +71,6 @@ The next topic of the course was to be Symbolic Execution, and i was planning to
 
 This is a great video that covers the basics of symbolic execution, but also covers how the DPLL algorithm that we learned earler in the semester can be lifted up to handle more complex formulas over not just booleans, but integers, arrays, strings, and so on.
 
-- [MIT Lecture on Symbolic Execution](https://www.youtube.com/watch?v=yRVZPvHYHzw)
+- [MIT Lecture on Symbolic Execution and intro to DPLL](https://www.youtube.com/watch?v=yRVZPvHYHzw)
 
 - A sample problem on [symbolic execution](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbex.pdf) and the [LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbex.tex)
