@@ -30,7 +30,7 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [Lecture 14: Symbolic Model Checking](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-14.pdf)
 
-- [Lecture 15: Synbolic Model Checking with Z3](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/Lecture-15.pdf)
+- [Lecture 15: Symbolic Model Checking with Z3](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/Lecture-15.pdf)
 
 
 # Assignments
@@ -43,10 +43,13 @@ Welcome to the HMC CS181 U materials wiki!
 
 # Post-COVID Shutdown Stuff
 
-## A set of videos and slides about symbolic model checking using Z3
+## Symbolic model checking
 
-- [Lecture 15: Synbolic Model Checking with Z3](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/Lecture-15.pdf)
+- [Lecture 15: Symbolic Model Checking with Z3](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/Lecture-15.pdf)
 
 - [Video Lecture](https://www.cs.hmc.edu/~bang/181/)
 
 - [The example source code](https://www.cs.hmc.edu/~bang/181/symbolic-model-checking-example.py)
+
+- [A sample problem](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-mc-z3.pdf) and the [LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-mc-z3.tex)
+)
