@@ -77,6 +77,14 @@ Here is an assignment on modelling a Queue using temporal logic.
 
 - [Modeling a queue LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/queue.tex)
 
+## LTL Model Checking Problems
+
+- [LTL Automaton Product Example](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ltl-ba-product.pdf)
+
+- [LTL Model Checking Problems](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ltl-ba-problem.pdf)
+
+- [LTL Model Checking LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ltl-ba-problem.tex)
+
 
 ## Model Checking Reading
 
