@@ -110,3 +110,12 @@ This is a great video that covers the basics of symbolic execution, but also cov
 - [Symbolic Exeuction Part 3](https://www.youtube.com/watch?v=8p8SpTeXsvY)
 
 - [Symbolic Exeuction Part 4](https://www.youtube.com/watch?v=T46n8rQapm8)
+
+
+## Some random problems
+
+Here are a few more problems, that might have shown up in an exam perhaps, or as HW, that you can take a look at.
+
+- [Various Problems](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/problems.pdf)
+
+- [LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/problems.tex)
