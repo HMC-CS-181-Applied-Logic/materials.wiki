@@ -63,4 +63,12 @@ Welcome to the HMC CS181 U materials wiki!
 
 ## Model Checking Reading
 
-- A very good chapter of [Huth and Ryan's Logic in Computer Science](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/logic-and-cs-ch-03.pdf). The rest of the book is great too, and covers other logic, BDDs, other modal logics, and more. 
+- A very good chapter of [Huth and Ryan's Logic in Computer Science](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/logic-and-cs-ch-03.pdf). The rest of the book is great too, and covers other logics, BDDs, other modal logics, and more. 
+
+## Symbolic Execution and DPLL 
+
+The next topic of the course was to be Symbolic Execution, and i was planning to have us all implement a small symbolic execution tool using Z3 to automatically generate tests for programs. 
+
+This is a great video that covers the basics of symbolic execution, but also covers how the DPLL algorithm that we learned earler in the semester can be lifted up to handle more complex formulas over not just booleans, but integers, arrays, strings, and so on.
+
+- [MIT Lecture on Symbolic Execution](https://www.youtube.com/watch?v=yRVZPvHYHzw)
