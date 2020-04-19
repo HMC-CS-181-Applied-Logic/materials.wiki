@@ -119,3 +119,21 @@ Here are a few more problems, that might have shown up in an exam perhaps, or as
 - [Various Problems](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/problems.pdf)
 
 - [LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/problems.tex)
+
+
+## Reasoning about Knowledge using Modal Logic
+
+This is something that I would love to cover in this class. It was a topic that I was going to throw in if we had time, or offer it as a possible final presentation option. 
+
+Basically, instead of thinking about a transition in a transition systems leading to another "state", you can thin of them as connecting "parallel worlds" that represent possible ways that things might actually be in the current world. Rather than thinking about temporality, we think about necessity and possibility, but using very similar reasoning to that of model checking. Roughly, instead of temporal logic, we use modal logic. 
+
+
+Here are some chapters. The whole book is [available online from the Honnold Mudd Library](https://ccl.on.worldcat.org/oclc/63119524).
+
+- [Chapter 0: Cover and TOC](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-00-front-matter.pdf) 
+
+- [Chapter 1: Introduction](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-01-intro.pdf) 
+
+- [Chapter 2: Model of Knowledge](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-02-model-knowledge.pdf) 
+
+- [Chapter 3: Completness and more](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-03-meta-results.pdf) 
