@@ -101,3 +101,12 @@ This is a great video that covers the basics of symbolic execution, but also cov
 - A sample problem on [symbolic execution](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbex.pdf) and the [LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbex.tex)
 
 
+### Additional Lectures on Symbolic Execution
+
+- [Symbolic Exeuction Part 1](https://www.youtube.com/watch?v=FlzroEd4pnw)
+
+- [Symbolic Exeuction Part 2](https://www.youtube.com/watch?v=k6GbaJq-aFo)
+
+- [Symbolic Exeuction Part 3](https://www.youtube.com/watch?v=8p8SpTeXsvY)
+
+- [Symbolic Exeuction Part 4](https://www.youtube.com/watch?v=T46n8rQapm8)
