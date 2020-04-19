@@ -61,6 +61,14 @@ Welcome to the HMC CS181 U materials wiki!
 
 - Preatty much the original paper on scalable model checking. [Model Checking: 10^20 states and beyond](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-model-checking-10-to-the-20-states-and-beyond.pdf)
 
+This was going to the the assignment for this reading:
+
+At this point in the course, you have familiarity with modeling reactive systems with transition diagrams, specifying properties using temporal logic, the CTL and LTL model checking algorithms, and, most recently, symbolic model checking and binary decision diagrams. With this background in mind, read the paper _Model Checking: Historical Perspective and Example_, by Ed Clarke and Sergey Berezin.
+
+(While not required, if you are interested to look at the original SMV specification referred to in the paper, it is provided. In addition, the original NASA technical report detailing an earlier analysis of the Space Shuttle guidance system is also provided.
+
+Write a response to this paper that summarizes what you think are the most important points and include your own thoughts or questions. I am expecting approximately 250 words and not more than 500 words. 
+
 ## Modelling a Queue
 
 Here is an assignment on modelling a Queue using temporal logic.
@@ -83,3 +91,5 @@ This is a great video that covers the basics of symbolic execution, but also cov
 - [MIT Lecture on Symbolic Execution and intro to DPLL](https://www.youtube.com/watch?v=yRVZPvHYHzw)
 
 - A sample problem on [symbolic execution](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbex.pdf) and the [LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbex.tex)
+
+
