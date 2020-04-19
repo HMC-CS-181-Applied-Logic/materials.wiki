@@ -14,7 +14,7 @@ Welcome to the HMC CS181 U materials wiki!
 
 - [Lecture 06: Transition Systems, Mutual Exclusion](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-06.pdf)
 
-- [Lecture 07: Transition Systems, Linear Temportal Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-07.pdf)
+- [Lecture 07: Transition Systems, Linear Temporal Logic](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-07.pdf)
 
 - [Lecture 08: NuSMV](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/lecture-slides/lecture-08.pdf)
 
@@ -59,9 +59,9 @@ Welcome to the HMC CS181 U materials wiki!
 
 - The original tech report on the [Model Checking of the Space Shuttle Guidance System!](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/FiniteStateAnalysisofSpaceShuttle.pdf) and the corresponding [smv file for the shuttle guidance system](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/shuttle-guidance.smv)
 
-- Preatty much the original paper on scalable model checking. [Model Checking: 10^20 states and beyond](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-model-checking-10-to-the-20-states-and-beyond.pdf)
+- Pretty much the original paper on scalable model checking. [Model Checking: 10^20 states and beyond](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-model-checking-10-to-the-20-states-and-beyond.pdf)
 
-This was going to the the assignment for this reading:
+This was going to be the assignment for this reading:
 
 At this point in the course, you have familiarity with modeling reactive systems with transition diagrams, specifying properties using temporal logic, the CTL and LTL model checking algorithms, and, most recently, symbolic model checking and binary decision diagrams. With this background in mind, read the paper _Model Checking: Historical Perspective and Example_, by Ed Clarke and Sergey Berezin.
 
@@ -69,9 +69,9 @@ At this point in the course, you have familiarity with modeling reactive systems
 
 Write a response to this paper that summarizes what you think are the most important points and include your own thoughts or questions. I am expecting approximately 250 words and not more than 500 words. 
 
-## Modelling a Queue
+## Modeling a Queue
 
-Here is an assignment on modelling a Queue using temporal logic.
+Here is an assignment on modeling a Queue using temporal logic.
 
 - [Modeling a queue](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/queue.pdf)
 
@@ -92,9 +92,9 @@ Here is an assignment on modelling a Queue using temporal logic.
 
 ## Symbolic Execution and DPLL 
 
-The next topic of the course was to be Symbolic Execution, and I was planning to have us all implement a small symbolic execution tool using Z3 to automatically generate tests for programs. Symbolic execution is closely related to DPLL, and also relies heavily on autmated theorem proves and satisfiability checking.
+The next topic of the course was to be Symbolic Execution, and I was planning to have us all implement a small symbolic execution tool using Z3 to automatically generate tests for programs. Symbolic execution is closely related to DPLL, and also relies heavily on automated theorem proves and satisfiability checking.
 
-This is a great video that covers the basics of symbolic execution, but also covers how the DPLL algorithm that we learned earler in the semester can be lifted up to handle more complex formulas over not just booleans, but integers, arrays, strings, and so on.
+This is a great video that covers the basics of symbolic execution, but also covers how the DPLL algorithm that we learned earlier in the semester can be lifted up to handle more complex formulas over not just booleans, but integers, arrays, strings, and so on.
 
 - [MIT Lecture on Symbolic Execution and intro to DPLL](https://www.youtube.com/watch?v=yRVZPvHYHzw)
 
@@ -103,13 +103,13 @@ This is a great video that covers the basics of symbolic execution, but also cov
 
 ### Additional Lectures on Symbolic Execution
 
-- [Symbolic Exeuction Part 1](https://www.youtube.com/watch?v=FlzroEd4pnw)
+- [Symbolic Execution Part 1](https://www.youtube.com/watch?v=FlzroEd4pnw)
 
-- [Symbolic Exeuction Part 2](https://www.youtube.com/watch?v=k6GbaJq-aFo)
+- [Symbolic Execution Part 2](https://www.youtube.com/watch?v=k6GbaJq-aFo)
 
-- [Symbolic Exeuction Part 3](https://www.youtube.com/watch?v=8p8SpTeXsvY)
+- [Symbolic Execution Part 3](https://www.youtube.com/watch?v=8p8SpTeXsvY)
 
-- [Symbolic Exeuction Part 4](https://www.youtube.com/watch?v=T46n8rQapm8)
+- [Symbolic Execution Part 4](https://www.youtube.com/watch?v=T46n8rQapm8)
 
 
 ## Some random problems
@@ -136,4 +136,4 @@ Here are some chapters. The whole book is [available online from the Honnold Mud
 
 - [Chapter 2: Model of Knowledge](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-02-model-knowledge.pdf) 
 
-- [Chapter 3: Completness and more](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-03-meta-results.pdf) 
+- [Chapter 3: Completeness and more](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-03-meta-results.pdf) 
