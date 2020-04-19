@@ -79,7 +79,7 @@ Here is an assignment on modelling a Queue using temporal logic.
 
 ## LTL Model Checking Problems
 
-- [LTL Automaton Product Example](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ltl-ba-product.pdf)
+- [LTL Automaton Product Example](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ba.pdf)
 
 - [LTL Model Checking Problems](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ltl-ba-problem.pdf)
 
