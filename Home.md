@@ -61,3 +61,6 @@ Welcome to the HMC CS181 U materials wiki!
 
 - Preatty much the original paper on scalable model checking. [Model Checking: 10^20 states and beyond](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-model-checking-10-to-the-20-states-and-beyond.pdf)
 
+## Model Checking Reading
+
+- A very good chapter of [Huth and Ryan's Logic in Computer Science](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/logic-and-cs-ch-03.pdf)
