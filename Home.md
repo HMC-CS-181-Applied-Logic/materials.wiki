@@ -52,4 +52,4 @@ Welcome to the HMC CS181 U materials wiki!
 - [The example source code](https://www.cs.hmc.edu/~bang/181/symbolic-model-checking-example.py)
 
 - [A sample problem](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-mc-z3.pdf) and the [LaTeX source](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/symbolic-mc-z3.tex)
-)
+
