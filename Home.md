@@ -125,7 +125,7 @@ Here are a few more problems, that might have shown up in an exam perhaps, or as
 
 This is something that I would love to cover in this class. It was a topic that I was going to throw in if we had time, or offer it as a possible final presentation option. 
 
-Basically, instead of thinking about a transition in a transition systems leading to another "state", you can thin of them as connecting "parallel worlds" that represent possible ways that things might actually be in the current world. Rather than thinking about temporality, we think about necessity and possibility, but using very similar reasoning to that of model checking. Roughly, instead of temporal logic, we use modal logic. 
+Basically, instead of thinking about a transition in a transition system as leading to another "state", you can think of transitions as connecting "parallel worlds" that represent possible ways that things might actually be in the current world. Rather than thinking about temporality (time), we think about necessity and possibility, but using very similar reasoning to that of model checking. Roughly, instead of temporal logic, we use modal logic. 
 
 
 Here are some chapters. The whole book is [available online from the Honnold Mudd Library](https://ccl.on.worldcat.org/oclc/63119524).
