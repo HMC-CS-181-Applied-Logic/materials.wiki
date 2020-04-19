@@ -63,4 +63,4 @@ Welcome to the HMC CS181 U materials wiki!
 
 ## Model Checking Reading
 
-- A very good chapter of [Huth and Ryan's Logic in Computer Science](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/logic-and-cs-ch-03.pdf). The rest of the book is great too. 
+- A very good chapter of [Huth and Ryan's Logic in Computer Science](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/logic-and-cs-ch-03.pdf). The rest of the book is great too, and covers other logic, BDDs, other modal logics, and more. 
