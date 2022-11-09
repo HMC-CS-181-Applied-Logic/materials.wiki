@@ -128,15 +128,15 @@ This is something that I would love to cover in this class. It was a topic that 
 Basically, instead of thinking about a transition in a transition system as leading to another "state", you can think of transitions as connecting "parallel worlds" that represent possible ways that things might actually be in the current world. Rather than thinking about temporality (time), we think about necessity and possibility, but using very similar reasoning to that of model checking. Roughly, instead of temporal logic, we use modal logic. 
 
 Some of the funnest parts have to do with agents reasoning about what other agents know. This book has a logic for formalizing statements like 
-["the don't know that we know they know!"](https://www.youtube.com/watch?v=wFmTEKnn64s)
+["they don't know that we know they know!"](https://www.youtube.com/watch?v=wFmTEKnn64s)
 
 
 Here are some chapters. The whole book is [available online from the Honnold Mudd Library](https://ccl.on.worldcat.org/oclc/63119524).
 
-- [Chapter 0: Cover and TOC](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-00-front-matter.pdf) 
+- [Chapter 0: Cover and TOC](ch-00-front-matter.pdf) 
 
-- [Chapter 1: Introduction](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-01-intro.pdf) 
+- [Chapter 1: Introduction](ch-01-intro.pdf) 
 
-- [Chapter 2: Model of Knowledge](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-02-model-knowledge.pdf) 
+- [Chapter 2: Model of Knowledge](ch-02-model-knowledge.pdf) 
 
-- [Chapter 3: Completeness and more](https://github.com/HMC-CS-181-Applied-Logic/materials/blob/master/hw-pdf/ch-03-meta-results.pdf) 
+- [Chapter 3: Completeness and more](ch-03-meta-results.pdf) 
